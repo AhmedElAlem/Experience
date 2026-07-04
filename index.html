@@ -1,282 +1,137 @@
-<!doctype html>
-<html lang="en" dir="ltr">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Scalixr Experience | Creative Experience & Entertainment AI Division</title>
-  <meta name="description" content="Scalixr Experience is a creative experience and entertainment AI division building immersive storytelling, sensory environments, visitor journey intelligence, show control systems, and future-ready entertainment platforms." />
-  <meta name="keywords" content="Scalixr Experience, Scalixr AI, AI entertainment, immersive experience design, creative experience AI, visitor journey intelligence, immersive storytelling, sensory environments, show control AI, entertainment AI platform, Saudi entertainment innovation, Riyadh AI experiences" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <link rel="canonical" href="https://experience.scalixrai.com/" />
-  <link rel="icon" href="assets/img/favicon.png" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Scalixr Experience | Creative Experience & Entertainment AI Division" />
-  <meta property="og:description" content="AI-powered immersive storytelling, sensory environments, visitor journey intelligence, and future-ready entertainment platforms." />
-  <meta property="og:url" content="https://experience.scalixrai.com/" />
-  <meta property="og:image" content="https://experience.scalixrai.com/assets/img/hero-immersive-command.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#070611" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"Organization",
-    "name":"Scalixr AI",
-    "url":"https://scalixrai.com/",
-    "email":"info@scalixrai.com",
-    "department":{"@type":"Organization","name":"Scalixr Experience","url":"https://experience.scalixrai.com/"}
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"FAQPage",
-    "mainEntity":[
-      {"@type":"Question","name":"What is Scalixr Experience?","acceptedAnswer":{"@type":"Answer","text":"Scalixr Experience is the creative experience and entertainment AI division within Scalixr AI, focused on immersive storytelling, sensory environments, entertainment concepts, visitor journey systems, and future-ready experience platforms."}},
-      {"@type":"Question","name":"Who is Scalixr Experience built for?","acceptedAnswer":{"@type":"Answer","text":"It is built for entertainment destinations, tourism projects, sports venues, events, exhibitions, museums, cultural experiences, malls, family entertainment centers, hospitality, resorts, and future city experience districts."}},
-      {"@type":"Question","name":"Does the platform include AI agents?","acceptedAnswer":{"@type":"Answer","text":"Yes. It can include creative experience agents, storytelling agents, visitor journey agents, sensory effects agents, event experience agents, destination concept agents, and feedback intelligence agents."}}
-    ]
-  }
-  </script>
-</head>
-<body>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <div class="page-loader" id="loader"><span></span><b>Scalixr Experience</b></div>
-
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Scalixr Experience home">
-      <img src="assets/img/logo-main.png" alt="Scalixr AI" />
-      <span></span>
-      <strong>EXPERIENCE</strong>
-    </a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#vision" data-i18n="navVision">Vision</a>
-      <a href="#engine" data-i18n="navEngine">Engine</a>
-      <a href="#platforms" data-i18n="navPlatforms">AI Platforms</a>
-      <a href="#media" data-i18n="navMedia">Media</a>
-      <a href="#faq" data-i18n="navFaq">FAQ</a>
-    </nav>
-    <div class="header-actions">
-      <button class="lang-toggle" id="langToggle" type="button">AR</button>
-      <a class="header-cta" href="#contact" data-i18n="navContact">Contact</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i></i><i></i></button>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" aria-label="Hero slideshow">
-      <canvas id="pulseCanvas" class="pulse-canvas" aria-hidden="true"></canvas>
-      <div class="hero-slides" id="heroSlides">
-        <article class="hero-slide active" style="--hero-bg:url('assets/img/immersive-theatre.webp')">
-          <div class="hero-bg"></div>
-          <div class="hero-content reveal-up">
-            <span class="eyebrow" data-i18n="heroEyebrow">SCALIXR AI STRATEGIC DIVISION</span>
-            <h1 data-i18n="heroTitle1">Creative AI experiences that turn imagination into human moments.</h1>
-            <p data-i18n="heroText1">Scalixr Experience designs immersive entertainment platforms, sensory environments, and visitor journeys powered by AI.</p>
-            <div class="hero-buttons">
-              <a class="btn primary" href="#engine" data-i18n="heroBtn1">Explore the experience engine</a>
-              <a class="btn ghost" href="#contact" data-i18n="heroBtn2">Partner with Scalixr</a>
-            </div>
-          </div>
-        </article>
-        <article class="hero-slide" style="--hero-bg:url('assets/img/hub-lounge.webp')">
-          <div class="hero-bg"></div>
-          <div class="hero-content">
-            <span class="eyebrow" data-i18n="slide2Eyebrow">IMMERSIVE STORYTELLING</span>
-            <h2 data-i18n="slide2Title">From story to spatial emotion.</h2>
-            <p data-i18n="slide2Text">Build destinations, events, museums, and attractions as living narratives that respond to people, mood, and context.</p>
-            <div class="hero-buttons"><a class="btn primary" href="#journey" data-i18n="slide2Btn">See the journey</a></div>
-          </div>
-        </article>
-        <article class="hero-slide" style="--hero-bg:url('assets/img/interactive-floor.webp')">
-          <div class="hero-bg"></div>
-          <div class="hero-content">
-            <span class="eyebrow" data-i18n="slide3Eyebrow">VISITOR INTELLIGENCE</span>
-            <h2 data-i18n="slide3Title">Design the full visitor journey before opening day.</h2>
-            <p data-i18n="slide3Text">Simulate touchpoints, emotions, flows, crowd behavior, content moments, and engagement outcomes in one intelligent ecosystem.</p>
-            <div class="hero-buttons"><a class="btn primary" href="#markets" data-i18n="slide3Btn">View target markets</a></div>
-          </div>
-        </article>
-        <article class="hero-slide" style="--hero-bg:url('assets/img/hologram-showcase.webp')">
-          <div class="hero-bg"></div>
-          <div class="hero-content">
-            <span class="eyebrow" data-i18n="slide4Eyebrow">SENSORY CONTROL</span>
-            <h2 data-i18n="slide4Title">A command center for future entertainment.</h2>
-            <p data-i18n="slide4Text">Lighting, projection, sound, scent, motion, atmosphere, and feedback loops coordinated through AI-assisted show control.</p>
-            <div class="hero-buttons"><a class="btn primary" href="#platforms" data-i18n="slide4Btn">View AI platforms</a></div>
-          </div>
-        </article>
-      </div>
-      <div class="hero-controls" aria-label="Hero controls">
-        <button class="slide-arrow" id="prevSlide" aria-label="Previous slide">‹</button>
-        <div class="slide-progress" id="slideDots"></div>
-        <button class="slide-arrow" id="nextSlide" aria-label="Next slide">›</button>
-      </div>
-    </section>
-
-    <section class="section intro" id="vision">
-      <div class="container split">
-        <div class="copy reveal-up">
-          <span class="eyebrow" data-i18n="visionEyebrow">THE CREATIVE EXPERIENCE DIVISION</span>
-          <h2 data-i18n="visionTitle">Entertainment designed as an intelligent, sensory ecosystem.</h2>
-          <p data-i18n="visionText">Scalixr Experience combines AI, storytelling, spatial design, entertainment engineering, sports concepts, sensory technologies, and immersive environments to transform imagination into interactive human experiences.</p>
-          <div class="metrics">
-            <div><strong>12+</strong><span data-i18n="metric1">AI platforms</span></div>
-            <div><strong>10</strong><span data-i18n="metric2">specialized agents</span></div>
-            <div><strong>360°</strong><span data-i18n="metric3">visitor journey</span></div>
-          </div>
-        </div>
-        <div class="visual-panel reveal-up delay-1">
-          <img src="assets/img/immersive-theatre-2.webp" alt="Immersive entertainment environment" loading="lazy" />
-          <div class="floating-note"><b data-i18n="visionNoteTitle">Experience OS</b><span data-i18n="visionNote">story · space · emotion · control</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section engine" id="engine">
-      <div class="container">
-        <div class="section-head reveal-up">
-          <span class="eyebrow" data-i18n="engineEyebrow">CREATIVE EXPERIENCE ENGINE</span>
-          <h2 data-i18n="engineTitle">A repeatable system for building immersive destinations and entertainment products.</h2>
-        </div>
-        <div class="engine-grid">
-          <article class="engine-card reveal-up"><span>01</span><h3 data-i18n="engine1Title">Concept Intelligence</h3><p data-i18n="engine1Text">Generate concepts, themes, stories, visitor promises, and entertainment logic before heavy production starts.</p></article>
-          <article class="engine-card reveal-up delay-1"><span>02</span><h3 data-i18n="engine2Title">Immersive Storytelling</h3><p data-i18n="engine2Text">Turn narrative ideas into spatial scenes, emotional sequences, sensory moments, and interactive story arcs.</p></article>
-          <article class="engine-card reveal-up delay-2"><span>03</span><h3 data-i18n="engine3Title">Sensory Atmosphere</h3><p data-i18n="engine3Text">Coordinate lighting, projection, sound, scent, fog, temperature, motion, and tactile effects into one designed atmosphere.</p></article>
-          <article class="engine-card reveal-up delay-3"><span>04</span><h3 data-i18n="engine4Title">Visitor Feedback Intelligence</h3><p data-i18n="engine4Text">Use behavior analytics and feedback loops to improve engagement, flow, satisfaction, and repeatability.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section journey" id="journey">
-      <div class="container split reverse">
-        <div class="visual-stack reveal-up">
-          <img class="stack-main" src="assets/img/hologram-showcase.webp" alt="Visitor journey network" loading="lazy" />
-          <div class="stack-row" aria-label="Experience supporting visuals">
-            <img class="stack-small" src="assets/img/presentation-space.webp" alt="Show control system" loading="lazy" />
-            <img class="stack-small" src="assets/img/immersive-theatre.webp" alt="Immersive theatre environment" loading="lazy" />
-          </div>
-        </div>
-        <div class="copy reveal-up delay-1">
-          <span class="eyebrow" data-i18n="journeyEyebrow">FROM IDEA TO OPERATED EXPERIENCE</span>
-          <h2 data-i18n="journeyTitle">One journey, five controlled layers.</h2>
-          <div class="timeline">
-            <div><b data-i18n="step1Title">Imagine</b><p data-i18n="step1Text">Develop the creative direction, story world, and destination logic.</p></div>
-            <div><b data-i18n="step2Title">Simulate</b><p data-i18n="step2Text">Model the visitor journey, flow, emotional rhythm, and engagement points.</p></div>
-            <div><b data-i18n="step3Title">Stage</b><p data-i18n="step3Text">Translate the scenario into projection, lighting, audio, effects, and control cues.</p></div>
-            <div><b data-i18n="step4Title">Operate</b><p data-i18n="step4Text">Use an AI-assisted command center to manage shows and live experience states.</p></div>
-            <div><b data-i18n="step5Title">Learn</b><p data-i18n="step5Text">Analyze feedback and behavior to refine content, flow, and future versions.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section platforms" id="platforms">
-      <div class="container">
-        <div class="section-head reveal-up">
-          <span class="eyebrow" data-i18n="platformsEyebrow">AI APPLICATIONS & AGENTS</span>
-          <h2 data-i18n="platformsTitle">The platform layer behind creative entertainment.</h2>
-        </div>
-        <div class="platform-layout">
-          <div class="platform-orbit reveal-up">
-            <div class="orbit-core"><strong>AI</strong><span data-i18n="orbitCore">Experience Command</span></div>
-            <i></i><i></i><i></i><i></i>
-          </div>
-          <div class="platform-list">
-            <div class="list-item reveal-up"><b data-i18n="platform1">AI Experience Design Platform</b><span data-i18n="platform1Text">Concepts, zones, atmospheres, and operating logic.</span></div>
-            <div class="list-item reveal-up"><b data-i18n="platform2">Immersive Storytelling Engine</b><span data-i18n="platform2Text">Narrative sequences, scenes, and visitor emotion arcs.</span></div>
-            <div class="list-item reveal-up"><b data-i18n="platform3">Sensory Scenario Builder</b><span data-i18n="platform3Text">Lighting, sound, scent, fog, motion, and tactile cues.</span></div>
-            <div class="list-item reveal-up"><b data-i18n="platform4">Visitor Journey Simulation System</b><span data-i18n="platform4Text">Flow, touchpoints, engagement, and feedback behavior.</span></div>
-            <div class="list-item reveal-up"><b data-i18n="platform5">Creative Entertainment Command Center</b><span data-i18n="platform5Text">Show control, live states, performance tracking, and operations.</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section gallery" id="markets">
-      <div class="container">
-        <div class="section-head reveal-up">
-          <span class="eyebrow" data-i18n="marketsEyebrow">MARKETS & USE CASES</span>
-          <h2 data-i18n="marketsTitle">Built for destinations where people remember the experience.</h2>
-        </div>
-        <div class="gallery-grid mosaic-grid">
-          <article class="photo-card large reveal-up"><img src="assets/img/experience-lab.webp" alt="Immersive experience lab" loading="lazy" /><div><h3 data-i18n="market1">Entertainment destinations</h3><p data-i18n="market1Text">Future-ready attractions, family entertainment centers, and immersive districts.</p></div></article>
-          <article class="photo-card small reveal-up delay-1"><img src="assets/img/hub-lounge-2.webp" alt="Partner lounge and experience briefing" loading="lazy" /><div><h3 data-i18n="market2">Museums & culture</h3></div></article>
-          <article class="photo-card small reveal-up delay-2"><img src="assets/img/material-gallery.webp" alt="Material and sensory gallery" loading="lazy" /><div><h3 data-i18n="market3">Tourism & leisure</h3></div></article>
-        </div>
-        <div class="visual-strip reveal-up delay-1" aria-label="Experience visual library">
-          <img src="assets/img/immersive-theatre.webp" alt="Immersive theatre and experience hall" loading="lazy" />
-          <img src="assets/img/interactive-floor.webp" alt="Interactive floor and immersive environment" loading="lazy" />
-          <img src="assets/img/hologram-showcase.webp" alt="AI-powered show and control display" loading="lazy" />
-          <img src="assets/img/future-hall.webp" alt="Future experience hall" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section class="section media" id="media">
-      <div class="container">
-        <div class="section-head reveal-up">
-          <span class="eyebrow" data-i18n="mediaEyebrow">MOTION & IMMERSION</span>
-          <h2 data-i18n="mediaTitle">Motion loops for the presentation website.</h2>
-        </div>
-        <div class="video-grid video-grid-wide">
-          <video class="reveal-up" src="assets/video/experience-control-flow.mp4" muted autoplay loop playsinline></video>
-          <video class="reveal-up delay-1" src="assets/video/immersive-show-space.mp4" muted autoplay loop playsinline></video>
-          <video class="reveal-up delay-2" src="assets/video/visitor-journey-simulation.mp4" muted autoplay loop playsinline></video>
-          <video class="reveal-up delay-1" src="assets/video/experience-immersive-lab.mp4" muted autoplay loop playsinline></video>
-          <video class="reveal-up delay-2" src="assets/video/experience-motion-floor.mp4" muted autoplay loop playsinline></video>
-        </div>
-      </div>
-    </section>
-
-    <section class="section faq" id="faq">
-      <div class="container split faq-split">
-        <div class="copy reveal-up">
-          <span class="eyebrow" data-i18n="faqEyebrow">FAQ</span>
-          <h2 data-i18n="faqTitle">Questions investors and partners may ask.</h2>
-          <p data-i18n="faqText">The section helps explain the division quickly for sponsors, operators, government entities, destination owners, and creative partners.</p>
-        </div>
-        <div class="faq-list reveal-up delay-1">
-          <details open><summary data-i18n="q1">What does Scalixr Experience build?</summary><p data-i18n="a1">It builds AI-powered immersive experience concepts, entertainment systems, storytelling platforms, sensory environments, and visitor journey intelligence.</p></details>
-          <details><summary data-i18n="q2">Is it only for entertainment venues?</summary><p data-i18n="a2">No. It also supports tourism, cultural districts, exhibitions, sports experiences, hospitality, museums, malls, and future city experience environments.</p></details>
-          <details><summary data-i18n="q3">How does AI support the experience?</summary><p data-i18n="a3">AI assists with concept generation, visitor journey simulation, sensory scenarios, show control, feedback analysis, and operational improvement.</p></details>
-          <details><summary data-i18n="q4">Can this become a sponsor-ready project?</summary><p data-i18n="a4">Yes. The division is structured as an independent business unit under Scalixr AI, suitable for partnerships, operators, investors, and strategic sponsors.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div class="container contact-panel reveal-up">
-        <div>
-          <span class="eyebrow" data-i18n="contactEyebrow">START THE CONVERSATION</span>
-          <h2 data-i18n="contactTitle">Build an experience people can feel, remember, and share.</h2>
-          <p data-i18n="contactText">For strategic collaboration, investment, sponsorship, or concept development, contact Scalixr AI.</p>
-          <div class="contact-cards">
-            <a href="https://wa.me/966503449892" target="_blank" rel="noopener"><b>WhatsApp</b><span>+966 50 344 9892</span></a>
-            <a href="mailto:info@scalixrai.com"><b>Email</b><span>info@scalixrai.com</span></a>
-            <div><b data-i18n="contactPerson">Project Contact</b><span>Eng. Hisham Haidar</span></div>
-          </div>
-        </div>
-        <form class="contact-form" id="contactForm">
-          <label><span data-i18n="formName">Name</span><input name="name" required /></label>
-          <label><span data-i18n="formEmail">Email</span><input type="email" name="email" required /></label>
-          <label><span data-i18n="formMessage">Message</span><textarea name="message" rows="5" required></textarea></label>
-          <button class="btn primary" type="submit" data-i18n="formBtn">Send inquiry</button>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Scalixr AI · Scalixr Experience</p>
-      <a class="back-top" href="#top" aria-label="Back to top">↑</a>
-    </div>
-  </footer>
-
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Scalixr Experience | AI Entertainment, Sports & Lifestyle</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{--bg:#07111d;--card:#101f31;--line:rgba(255,255,255,.09);--text:#eef6ff;--muted:#a9bdd1;--gold:#ddbd78;--cyan:#8ee8ff;--radius:28px;--shadow:0 24px 80px rgba(0,0,0,.36)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 0%,rgba(165,119,255,.16),transparent 28%),radial-gradient(circle at 88% 12%,rgba(142,232,255,.12),transparent 26%),linear-gradient(180deg,#07111d,#0a1727 45%,#07111d);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}body[dir=rtl]{font-family:Tajawal,Inter,sans-serif}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.container{width:min(96vw,1600px);margin:auto}.site-header{position:sticky;top:0;z-index:60;background:rgba(7,17,29,.84);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}.brand{display:grid;gap:3px}.brand-kicker,.eyebrow,.section-kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:800}.brand-name{font-size:1.05rem;font-weight:900}.main-nav{display:flex;align-items:center;gap:22px}.main-nav a{color:var(--muted);font-weight:600}.lang-switch,.menu-toggle,.image-button,.lightbox-btn{border:0;background:none;cursor:pointer;font:inherit;color:inherit}.lang-switch{padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}.menu-toggle{display:none;flex-direction:column;gap:5px;padding:8px}.menu-toggle span{width:24px;height:2px;background:#fff;border-radius:10px}.hero{position:relative;padding:105px 0 80px;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 38%,rgba(221,189,120,.16),transparent 30%)}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:.92fr 1.08fr;gap:36px;align-items:center}.hero h1{font-size:clamp(2.7rem,6vw,5.6rem);line-height:1.03;margin:16px 0;max-width:880px}.hero-text,.lead{font-size:1.15rem;line-height:1.85;color:var(--muted);max-width:900px}.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border-radius:999px;font-weight:900;transition:.25s}.btn-primary{background:linear-gradient(135deg,var(--cyan),var(--gold));color:#07111d;box-shadow:var(--shadow)}.btn-secondary{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13)}.btn:hover{transform:translateY(-2px)}.hero-showcase{display:grid;grid-template-columns:1fr 1fr;gap:18px}.hero-poster{border-radius:30px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:rgba(255,255,255,.04);animation:float 7s ease-in-out infinite}.hero-poster:nth-child(1){grid-column:1/3}.hero-poster:nth-child(2){animation-delay:.6s}.hero-poster:nth-child(3){animation-delay:1.2s}.hero-poster img{width:100%;height:260px;object-fit:cover}.hero-poster:nth-child(1) img{height:360px}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}.section{padding:86px 0}.alt{background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.04));border-block:1px solid rgba(255,255,255,.05)}.section-head{max-width:980px;margin:0 auto 38px;text-align:center}.section-head h2{font-size:clamp(2rem,4vw,3.55rem);line-height:1.12;margin:0 0 14px}.cards-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.experience-card{min-height:720px;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(16,31,49,.96),rgba(9,20,33,.98));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s}.experience-card:hover{transform:translateY(-8px);border-color:rgba(142,232,255,.32);box-shadow:0 32px 90px rgba(0,0,0,.5)}.image-button{display:block;width:100%;height:430px;padding:16px;background:radial-gradient(circle at 50% 0%,rgba(142,232,255,.12),transparent 44%),rgba(255,255,255,.025)}.image-button img{width:100%;height:100%;object-fit:contain;border-radius:20px;background:#07111d;transition:transform .55s,filter .35s}.experience-card:hover .image-button img{transform:scale(1.035);filter:saturate(1.08)}.card-body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:14px;flex:1}.card-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.card-number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(142,232,255,.13);color:var(--cyan);font-weight:900}.card-category{padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#dceaf6;font-weight:700}.card-title{font-size:clamp(1.5rem,2.1vw,2.1rem);line-height:1.25;margin:0}.card-desc{font-size:1.05rem;line-height:1.8;color:var(--muted);margin:0}.flow-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.flow-card,.contact-panel,.contact-form{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);background:linear-gradient(180deg,rgba(16,31,49,.96),rgba(9,20,33,.98))}.flow-card{padding:28px}.flow-card span{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(221,189,120,.13);color:var(--gold);font-weight:900;margin-bottom:18px}.flow-card p{color:var(--muted);line-height:1.8}.contact-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.contact-panel{padding:30px}.contact-panel h2{font-size:clamp(2rem,3.8vw,3.5rem);line-height:1.15;margin:10px 0 16px}.contact-list{display:grid;gap:14px;margin-top:24px}.contact-list div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.08)}.contact-list span{display:block;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;margin-bottom:6px;font-weight:800}.contact-form{padding:30px;display:flex;flex-direction:column;gap:18px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field{display:grid;gap:10px}.field-full{grid-column:1/-1}.field span{font-weight:800;color:#dceaf6}.contact-form input,.contact-form textarea{width:100%;padding:15px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.055);color:#fff;outline:none;font:inherit}.contact-form textarea{min-height:170px;resize:vertical}.submit-btn{align-self:flex-start;min-width:250px;border:0;cursor:pointer}.site-footer{padding:22px 0;border-top:1px solid var(--line);color:var(--muted)}.footer-wrap{display:flex;justify-content:space-between;align-items:center}.back-top{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08)}.reveal{opacity:0;transform:translateY(32px);transition:opacity .75s,transform .75s}.reveal.visible{opacity:1;transform:none}.lightbox{position:fixed;inset:0;z-index:200;background:rgba(3,8,15,.94);display:none;align-items:center;justify-content:center;padding:28px;backdrop-filter:blur(14px)}.lightbox.open{display:flex}body.lightbox-active{overflow:hidden}.lightbox figure{margin:0;width:min(1280px,calc(100vw - 120px));display:grid;gap:12px;justify-items:center}.lightbox img{width:100%;max-height:78vh;object-fit:contain;border-radius:22px;border:1px solid rgba(255,255,255,.12);background:#07111d}.lightbox figcaption{text-align:center;color:#dbe9f6;line-height:1.7}.lightbox figcaption strong{display:block;font-size:1.08rem;margin-bottom:4px}.lightbox-btn{position:absolute;display:grid;place-items:center;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16)}.lightbox-close{top:20px;inset-inline-end:20px;width:48px;height:48px;border-radius:50%;font-size:2rem}.lightbox-prev,.lightbox-next{top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:50%;font-size:2.5rem}.lightbox-prev{inset-inline-start:22px}.lightbox-next{inset-inline-end:22px}body[dir=rtl] .main-nav{flex-direction:row-reverse}body[dir=rtl] .section-head,body[dir=rtl] .hero-copy,body[dir=rtl] .contact-panel,body[dir=rtl] .contact-form{text-align:right}body[dir=rtl] h1{line-height:1.22;letter-spacing:0}body[dir=rtl] h2{line-height:1.28;letter-spacing:0}body[dir=rtl] .hero-text,body[dir=rtl] .lead,body[dir=rtl] .card-desc,body[dir=rtl] .flow-card p{line-height:2}body[dir=rtl] .card-title{line-height:1.55}@media(max-width:1100px){.hero-grid,.contact-layout{grid-template-columns:1fr}.cards-grid{grid-template-columns:1fr}.experience-card{min-height:auto}.image-button{height:460px}}@media(max-width:820px){.menu-toggle{display:flex}.main-nav{position:fixed;inset:74px 16px auto 16px;display:none;flex-direction:column;align-items:flex-start;padding:18px;border-radius:22px;background:rgba(7,17,29,.98);border:1px solid var(--line);box-shadow:var(--shadow)}.main-nav.open{display:flex}.flow-grid,.hero-showcase,.form-grid{grid-template-columns:1fr}.hero-poster:nth-child(1){grid-column:auto}.hero-poster img,.hero-poster:nth-child(1) img{height:240px}.image-button{height:330px}.submit-btn{width:100%;min-width:0}.lightbox figure{width:calc(100vw - 36px)}.lightbox-prev,.lightbox-next{top:auto;bottom:18px;transform:none;width:48px;height:48px}}
+</style></head><body><header class="site-header"><div class="container nav-wrap"><a href="#home" class="brand"><span class="brand-kicker" data-i18n="brandKicker">A Scalixr AI Strategic Division</span><span class="brand-name">Scalixr Experience</span></a><button class="menu-toggle" type="button" aria-label="Menu"><span></span><span></span><span></span></button><nav class="main-nav"><a href="#gallery" data-i18n="navGallery">Gallery</a><a href="#flow" data-i18n="navFlow">Experience Flow</a><a href="#contact" data-i18n="navContact">Contact</a><button class="lang-switch" type="button" data-lang="ar">AR</button></nav></div></header><main id="home"><section class="hero"><div class="container hero-grid"><div class="hero-copy reveal"><p class="eyebrow" data-i18n="brandKicker">A Scalixr AI Strategic Division</p><h1 data-i18n="heroTitle">AI-powered experiences for entertainment, sport, lifestyle and family engagement.</h1><p class="hero-text" data-i18n="heroText">A premium showcase for interactive concepts: immersive entertainment, music, children’s learning, wellness companions, sports motivation, digital fashion, storytelling and relationship support.</p><div class="hero-actions"><a href="#gallery" class="btn btn-primary" data-i18n="heroBtn1">View experience cards</a><a href="#contact" class="btn btn-secondary" data-i18n="heroBtn2">Contact Scalixr</a></div></div><div class="hero-showcase"><div class="hero-poster reveal"><img src="assets/images/sensora-ai.webp" alt="Sensora AI Immersive Entertainment"></div>
+<div class="hero-poster reveal"><img src="assets/images/roxana-dj.webp" alt="Roxana Interactive Digital DJ"></div>
+<div class="hero-poster reveal"><img src="assets/images/child-center.webp" alt="AI Child Development &amp; Entertainment Center"></div></div></div></section><section id="gallery" class="section alt"><div class="container"><div class="section-head reveal"><p class="section-kicker" data-i18n="galleryKicker">Client Experience Gallery</p><h2 data-i18n="galleryTitle">Each service is presented as a large responsive card with its own image, title and explanation.</h2><p class="lead" data-i18n="galleryLead">All service descriptions are now placed directly under their matching image. Click any visual to review it in a larger lightbox.</p></div><div class="cards-grid"><article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="KOVA Daily Lifestyle Companion"><img src="assets/images/kova-lifestyle.webp" alt="KOVA Daily Lifestyle Companion" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">01</span><span class="card-category">Lifestyle Companion</span></div>
+    <h3 class="card-title">KOVA Daily Lifestyle Companion</h3>
+    <p class="card-desc">A premium AI companion for daily routine, motivation, activity, wellness loops and elevated lifestyle moments.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Carely Memory Companion"><img src="assets/images/carely-memory.webp" alt="Carely Memory Companion" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">02</span><span class="card-category">Care &amp; Memory</span></div>
+    <h3 class="card-title">Carely Memory Companion</h3>
+    <p class="card-desc">An AI care concept that supports family connection, memory, reminders, safety and peace of mind.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="D&amp;T Digital Haute Couture AI"><img src="assets/images/digital-couture.webp" alt="D&amp;T Digital Haute Couture AI" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">03</span><span class="card-category">Digital Fashion</span></div>
+    <h3 class="card-title">D&amp;T Digital Haute Couture AI</h3>
+    <p class="card-desc">A fashion platform for AI-assisted styling, custom dress concepts, digital fitting and fast couture personalization.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="ARA Astrology, Dreams &amp; Rituals"><img src="assets/images/ara-astrology.webp" alt="ARA Astrology, Dreams &amp; Rituals" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">04</span><span class="card-category">Mystic Experience</span></div>
+    <h3 class="card-title">ARA Astrology, Dreams &amp; Rituals</h3>
+    <p class="card-desc">An interactive world around signs, dreams, rituals, personal energy and fantasy-led discovery.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Sensora AI Immersive Entertainment"><img src="assets/images/sensora-ai.webp" alt="Sensora AI Immersive Entertainment" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">05</span><span class="card-category">Immersive Entertainment</span></div>
+    <h3 class="card-title">Sensora AI Immersive Entertainment</h3>
+    <p class="card-desc">A sensory entertainment concept where visuals, sound, motion and audience presence become one immersive experience.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Roxana Interactive Digital DJ"><img src="assets/images/roxana-dj.webp" alt="Roxana Interactive Digital DJ" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">06</span><span class="card-category">Music &amp; Nightlife</span></div>
+    <h3 class="card-title">Roxana Interactive Digital DJ</h3>
+    <p class="card-desc">An interactive AI DJ persona that reads mood, plays, remixes and responds to audience energy.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Daily Walking &amp; Sports Companion"><img src="assets/images/walking-sports.webp" alt="Daily Walking &amp; Sports Companion" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">07</span><span class="card-category">Sports Motivation</span></div>
+    <h3 class="card-title">Daily Walking &amp; Sports Companion</h3>
+    <p class="card-desc">A friendly AI companion that encourages walking, sport, movement goals and healthier daily habits.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Interactive Book Character Experience"><img src="assets/images/reader-character.webp" alt="Interactive Book Character Experience" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">08</span><span class="card-category">Interactive Reading</span></div>
+    <h3 class="card-title">Interactive Book Character Experience</h3>
+    <p class="card-desc">A reading experience where the audience enters the story, becomes a character and interacts with the narrative.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="When the Audience Becomes the Artist"><img src="assets/images/audience-artist.webp" alt="When the Audience Becomes the Artist" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">09</span><span class="card-category">AI Live Art</span></div>
+    <h3 class="card-title">When the Audience Becomes the Artist</h3>
+    <p class="card-desc">A participatory festival concept where people create, perform and shape live art with AI assistance.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="AVA Mirror Personal Style Companion"><img src="assets/images/ava-mirror.webp" alt="AVA Mirror Personal Style Companion" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">10</span><span class="card-category">Personal Style</span></div>
+    <h3 class="card-title">AVA Mirror Personal Style Companion</h3>
+    <p class="card-desc">A personal AI mirror for look, style, confidence, wardrobe guidance and daily self-presentation.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Senior Daily Health Companion"><img src="assets/images/senior-health.webp" alt="Senior Daily Health Companion" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">11</span><span class="card-category">Senior Wellness</span></div>
+    <h3 class="card-title">Senior Daily Health Companion</h3>
+    <p class="card-desc">A health companion for older adults focused on care, reminders, connection, comfort and everyday wellbeing.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Child Development AI Companions"><img src="assets/images/child-companions.webp" alt="Child Development AI Companions" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">12</span><span class="card-category">Child Development</span></div>
+    <h3 class="card-title">Child Development AI Companions</h3>
+    <p class="card-desc">AI characters that help children build skills, curiosity, confidence, creativity and playful learning habits.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="AI Child Development &amp; Entertainment Center"><img src="assets/images/child-center.webp" alt="AI Child Development &amp; Entertainment Center" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">13</span><span class="card-category">Kids Edutainment</span></div>
+    <h3 class="card-title">AI Child Development &amp; Entertainment Center</h3>
+    <p class="card-desc">A playful environment that blends child development, entertainment, safety and AI-powered learning journeys.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="SoulSync AI Relationship Advisor"><img src="assets/images/soulsync.webp" alt="SoulSync AI Relationship Advisor" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">14</span><span class="card-category">Relationship Support</span></div>
+    <h3 class="card-title">SoulSync AI Relationship Advisor</h3>
+    <p class="card-desc">A relationship advisor concept that helps people understand, connect, communicate and grow together.</p>
+  </div>
+</article>
+<article class="experience-card reveal">
+  <button class="image-button" type="button" aria-label="Interactive Digital Children’s Stories"><img src="assets/images/stories.webp" alt="Interactive Digital Children’s Stories" loading="lazy"></button>
+  <div class="card-body">
+    <div class="card-meta"><span class="card-number">15</span><span class="card-category">Children’s Stories</span></div>
+    <h3 class="card-title">Interactive Digital Children’s Stories</h3>
+    <p class="card-desc">A digital storytelling platform where children can create, connect, play and live stories interactively.</p>
+  </div>
+</article></div></div></section><section id="flow" class="section"><div class="container"><div class="section-head reveal"><p class="section-kicker" data-i18n="flowKicker">Experience Flow</p><h2 data-i18n="flowTitle">From concept to immersive audience engagement.</h2></div><div class="flow-grid"><article class="flow-card reveal"><span>01</span><h3 data-i18n="flow1Title">Attract</h3><p data-i18n="flow1Text">Use powerful visuals and clear concepts to capture attention immediately.</p></article><article class="flow-card reveal"><span>02</span><h3 data-i18n="flow2Title">Engage</h3><p data-i18n="flow2Text">Turn users into participants through personalization, interaction and emotional connection.</p></article><article class="flow-card reveal"><span>03</span><h3 data-i18n="flow3Title">Scale</h3><p data-i18n="flow3Text">Apply the same experience logic across entertainment, sports, kids, fashion, books and daily life.</p></article></div></div></section><section id="contact" class="section alt"><div class="container contact-layout"><div class="contact-panel reveal"><p class="section-kicker" data-i18n="contactKicker">Contact</p><h2 data-i18n="contactTitle">Start the next Scalixr Experience conversation.</h2><p class="lead" data-i18n="contactLead">Send the inquiry directly to WhatsApp with the message details already prepared.</p><div class="contact-list"><div><span data-i18n="waLabel">WhatsApp</span><a href="https://wa.me/966503449892" target="_blank">+966 50 344 9892</a></div><div><span data-i18n="emailLabel">Email</span><a href="mailto:info@scalixrai.com">info@scalixrai.com</a></div><div><span data-i18n="personLabel">Project Contact</span><strong>Eng. Hisham Haidar</strong></div></div></div><form class="contact-form reveal"><div class="form-grid"><label class="field"><span data-i18n="nameLabel">Name</span><input type="text" placeholder="Name" required></label><label class="field"><span data-i18n="emailInputLabel">Email</span><input type="email" placeholder="Email"></label><label class="field field-full"><span data-i18n="phoneLabel">Phone</span><input type="text" placeholder="Phone"></label><label class="field field-full"><span data-i18n="messageLabel">Message</span><textarea placeholder="Message" required></textarea></label></div><button class="btn btn-primary submit-btn" type="submit" data-i18n="sendBtn">Send to WhatsApp</button></form></div></section></main><footer class="site-footer"><div class="container footer-wrap"><p>© 2026 Scalixr AI · Scalixr Experience</p><a href="#home" class="back-top">↑</a></div></footer><div class="lightbox"><button class="lightbox-btn lightbox-close" type="button">×</button><button class="lightbox-btn lightbox-prev" type="button">‹</button><figure><img src="" alt=""><figcaption></figcaption></figure><button class="lightbox-btn lightbox-next" type="button">›</button></div><script>
+const body=document.body,nav=document.querySelector('.main-nav'),items=[{"asset": "kova-lifestyle.webp", "title_en": "KOVA Daily Lifestyle Companion", "title_ar": "KOVA مرافق أسلوب الحياة اليومي", "category_en": "Lifestyle Companion", "category_ar": "مرافق يومي", "desc_en": "A premium AI companion for daily routine, motivation, activity, wellness loops and elevated lifestyle moments.", "desc_ar": "مرافق ذكاء اصطناعي يومي للروتين والتحفيز والنشاط والعافية ورفع جودة تفاصيل الحياة اليومية."}, {"asset": "carely-memory.webp", "title_en": "Carely Memory Companion", "title_ar": "إذا أنتم نسيتم كارلي لا تنسى", "category_en": "Care & Memory", "category_ar": "الرعاية والذاكرة", "desc_en": "An AI care concept that supports family connection, memory, reminders, safety and peace of mind.", "desc_ar": "مفهوم رعاية بالذكاء الاصطناعي يدعم التواصل العائلي والذاكرة والتذكير والسلامة وراحة البال."}, {"asset": "digital-couture.webp", "title_en": "D&T Digital Haute Couture AI", "title_ar": "أول هوت كوتير رقمي بالذكاء الاصطناعي", "category_en": "Digital Fashion", "category_ar": "أزياء رقمية", "desc_en": "A fashion platform for AI-assisted styling, custom dress concepts, digital fitting and fast couture personalization.", "desc_ar": "منصة أزياء للتصميم والتنسيق بالذكاء الاصطناعي وتجربة الفساتين الرقمية وتخصيص الهوت كوتير بسرعة."}, {"asset": "ara-astrology.webp", "title_en": "ARA Astrology, Dreams & Rituals", "title_ar": "برجك حلمك وقهوتك وطاقتك المرتبطة بالنجوم والأبراج كلها هنا", "category_en": "Mystic Experience", "category_ar": "تجربة رمزية وخيالية", "desc_en": "An interactive world around signs, dreams, rituals, personal energy and fantasy-led discovery.", "desc_ar": "عالم تفاعلي حول الأبراج والأحلام والطقوس والطاقة الشخصية والاكتشاف الخيالي."}, {"asset": "sensora-ai.webp", "title_en": "Sensora AI Immersive Entertainment", "title_ar": "تجربة ترفيهية تحاكي كل حواس المشاهد", "category_en": "Immersive Entertainment", "category_ar": "ترفيه غامر", "desc_en": "A sensory entertainment concept where visuals, sound, motion and audience presence become one immersive experience.", "desc_ar": "مفهوم ترفيهي حسي يجمع الصورة والصوت والحركة وحضور الجمهور داخل تجربة غامرة واحدة."}, {"asset": "roxana-dj.webp", "title_en": "Roxana Interactive Digital DJ", "title_ar": "روكسان دي جي أول دي جي رقمي تفاعلي", "category_en": "Music & Nightlife", "category_ar": "موسيقى وترفيه ليلي", "desc_en": "An interactive AI DJ persona that reads mood, plays, remixes and responds to audience energy.", "desc_ar": "شخصية دي جي تفاعلية تقرأ المزاج وتشغّل وتعيد المزج وتتفاعل مع طاقة الجمهور."}, {"asset": "walking-sports.webp", "title_en": "Daily Walking & Sports Companion", "title_ar": "صديق يومي يشجع على المشي والرياضة", "category_en": "Sports Motivation", "category_ar": "تحفيز رياضي", "desc_en": "A friendly AI companion that encourages walking, sport, movement goals and healthier daily habits.", "desc_ar": "صديق ذكي يشجع على المشي والرياضة وأهداف الحركة والعادات الصحية اليومية."}, {"asset": "reader-character.webp", "title_en": "Interactive Book Character Experience", "title_ar": "عندما يصبح القارئ أحد شخصيات الرواية ويتفاعل معها", "category_en": "Interactive Reading", "category_ar": "قراءة تفاعلية", "desc_en": "A reading experience where the audience enters the story, becomes a character and interacts with the narrative.", "desc_ar": "تجربة قراءة يدخل فيها الجمهور إلى القصة ويصبح شخصية ويتفاعل مع عالم الرواية."}, {"asset": "audience-artist.webp", "title_en": "When the Audience Becomes the Artist", "title_ar": "عندما يصبح الجمهور هو الفنان والموسيقي مع الذكاء الاصطناعي", "category_en": "AI Live Art", "category_ar": "فن حي بالذكاء الاصطناعي", "desc_en": "A participatory festival concept where people create, perform and shape live art with AI assistance.", "desc_ar": "مفهوم مهرجان تفاعلي يجعل الجمهور يبدع ويؤدي ويشكل الفن الحي بمساعدة الذكاء الاصطناعي."}, {"asset": "ava-mirror.webp", "title_en": "AVA Mirror Personal Style Companion", "title_ar": "مرافق الإنسان لأسلوبه اليومي", "category_en": "Personal Style", "category_ar": "الأسلوب الشخصي", "desc_en": "A personal AI mirror for look, style, confidence, wardrobe guidance and daily self-presentation.", "desc_ar": "مرآة ذكية للمظهر والأسلوب والثقة وتنسيق الملابس وتحسين الحضور اليومي."}, {"asset": "senior-health.webp", "title_en": "Senior Daily Health Companion", "title_ar": "مرافق الصحة اليومي للكبار", "category_en": "Senior Wellness", "category_ar": "صحة الكبار", "desc_en": "A health companion for older adults focused on care, reminders, connection, comfort and everyday wellbeing.", "desc_ar": "مرافق صحي لكبار السن يركز على الرعاية والتذكير والتواصل والراحة والرفاهية اليومية."}, {"asset": "child-companions.webp", "title_en": "Child Development AI Companions", "title_ar": "مرافقين الطفل اليومي لتطوير قدراته", "category_en": "Child Development", "category_ar": "تطوير الطفل", "desc_en": "AI characters that help children build skills, curiosity, confidence, creativity and playful learning habits.", "desc_ar": "شخصيات ذكاء اصطناعي تساعد الطفل على بناء المهارات والفضول والثقة والإبداع وعادات التعلم الممتع."}, {"asset": "child-center.webp", "title_en": "AI Child Development & Entertainment Center", "title_ar": "مركز تطوير وترفيه الطفل بمساعدة الذكاء الاصطناعي", "category_en": "Kids Edutainment", "category_ar": "ترفيه وتطوير الطفل", "desc_en": "A playful environment that blends child development, entertainment, safety and AI-powered learning journeys.", "desc_ar": "بيئة ممتعة تمزج تطوير الطفل والترفيه والسلامة ورحلات التعلم المدعومة بالذكاء الاصطناعي."}, {"asset": "soulsync.webp", "title_en": "SoulSync AI Relationship Advisor", "title_ar": "مستشار العلاقات اليومي لكل الناس", "category_en": "Relationship Support", "category_ar": "دعم العلاقات", "desc_en": "A relationship advisor concept that helps people understand, connect, communicate and grow together.", "desc_ar": "مفهوم مستشار علاقات يساعد الناس على الفهم والتواصل والتعبير والنمو معًا."}, {"asset": "stories.webp", "title_en": "Interactive Digital Children’s Stories", "title_ar": "منصة قصص الأطفال الرقمية التفاعلية", "category_en": "Children’s Stories", "category_ar": "قصص أطفال", "desc_en": "A digital storytelling platform where children can create, connect, play and live stories interactively.", "desc_ar": "منصة قصص رقمية تتيح للأطفال الإبداع والتواصل واللعب وعيش القصص بشكل تفاعلي."}];
+document.querySelector('.menu-toggle')?.addEventListener('click',()=>nav.classList.toggle('open'));
+document.querySelectorAll('.main-nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const t={en:{brandKicker:'A Scalixr AI Strategic Division',navGallery:'Gallery',navFlow:'Experience Flow',navContact:'Contact',heroTitle:'AI-powered experiences for entertainment, sport, lifestyle and family engagement.',heroText:'A premium showcase for interactive concepts: immersive entertainment, music, children’s learning, wellness companions, sports motivation, digital fashion, storytelling and relationship support.',heroBtn1:'View experience cards',heroBtn2:'Contact Scalixr',galleryKicker:'Client Experience Gallery',galleryTitle:'Each service is presented as a large responsive card with its own image, title and explanation.',galleryLead:'All service descriptions are now placed directly under their matching image. Click any visual to review it in a larger lightbox.',flowKicker:'Experience Flow',flowTitle:'From concept to immersive audience engagement.',flow1Title:'Attract',flow1Text:'Use powerful visuals and clear concepts to capture attention immediately.',flow2Title:'Engage',flow2Text:'Turn users into participants through personalization, interaction and emotional connection.',flow3Title:'Scale',flow3Text:'Apply the same experience logic across entertainment, sports, kids, fashion, books and daily life.',contactKicker:'Contact',contactTitle:'Start the next Scalixr Experience conversation.',contactLead:'Send the inquiry directly to WhatsApp with the message details already prepared.',waLabel:'WhatsApp',emailLabel:'Email',personLabel:'Project Contact',nameLabel:'Name',emailInputLabel:'Email',phoneLabel:'Phone',messageLabel:'Message',sendBtn:'Send to WhatsApp'},ar:{brandKicker:'قطاع استراتيجي ضمن سكاليكسر AI',navGallery:'المعرض',navFlow:'رحلة التجربة',navContact:'التواصل',heroTitle:'تجارب مدعومة بالذكاء الاصطناعي للترفيه والرياضة وأسلوب الحياة وتفاعل الأسرة.',heroText:'عرض فاخر لمفاهيم تفاعلية تشمل الترفيه الغامر والموسيقى وتعلم الأطفال والمرافقين الصحيين وتحفيز الرياضة والأزياء الرقمية والسرد القصصي ودعم العلاقات.',heroBtn1:'عرض كروت التجارب',heroBtn2:'تواصل مع سكاليكسر',galleryKicker:'معرض تجارب العميل',galleryTitle:'كل خدمة معروضة داخل كارت كبير ومتجاوب يحتوي صورتها وعنوانها وشرحها.',galleryLead:'تم وضع شرح كل خدمة مباشرة أسفل الصورة الخاصة بها. اضغط على أي صورة لعرضها بحجم أكبر.',flowKicker:'رحلة التجربة',flowTitle:'من الفكرة إلى تفاعل الجمهور داخل تجربة غامرة.',flow1Title:'جذب الانتباه',flow1Text:'استخدام صور قوية ومفاهيم واضحة لالتقاط الانتباه فورًا.',flow2Title:'التفاعل',flow2Text:'تحويل المستخدمين إلى مشاركين عبر التخصيص والتفاعل والارتباط العاطفي.',flow3Title:'التوسع',flow3Text:'تطبيق نفس منطق التجربة على الترفيه والرياضة والأطفال والأزياء والكتب والحياة اليومية.',contactKicker:'التواصل',contactTitle:'ابدأ محادثة تجربة سكاليكسر القادمة.',contactLead:'أرسل الاستفسار مباشرة إلى واتساب مع تجهيز تفاصيل الرسالة تلقائيًا.',waLabel:'واتساب',emailLabel:'البريد الإلكتروني',personLabel:'مسؤول المشروع',nameLabel:'الاسم',emailInputLabel:'البريد الإلكتروني',phoneLabel:'الهاتف',messageLabel:'الرسالة',sendBtn:'إرسال إلى واتساب'}};
+function lang(l){document.documentElement.lang=l;body.dir=l==='ar'?'rtl':'ltr';let b=document.querySelector('.lang-switch');b.dataset.lang=l==='ar'?'en':'ar';b.textContent=l==='ar'?'EN':'AR';document.querySelectorAll('[data-i18n]').forEach(e=>{let k=e.dataset.i18n;if(t[l][k])e.textContent=t[l][k]});document.querySelectorAll('.experience-card').forEach((c,i)=>{let it=items[i];c.querySelector('.card-title').textContent=l==='ar'?it.title_ar:it.title_en;c.querySelector('.card-desc').textContent=l==='ar'?it.desc_ar:it.desc_en;c.querySelector('.card-category').textContent=l==='ar'?it.category_ar:it.category_en;c.querySelector('img').alt=l==='ar'?it.title_ar:it.title_en})}
+lang('en');document.querySelector('.lang-switch').onclick=e=>lang(e.currentTarget.dataset.lang);
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.14});document.querySelectorAll('.reveal').forEach((e,i)=>{e.style.transitionDelay=`${Math.min(i*45,360)}ms`;obs.observe(e)});
+let lb=document.querySelector('.lightbox'),lbimg=lb.querySelector('img'),cap=lb.querySelector('figcaption'),active=0;
+function openLb(i){active=(i+items.length)%items.length;let it=items[active],ar=document.documentElement.lang==='ar';lbimg.src='assets/images/'+it.asset;lbimg.alt=ar?it.title_ar:it.title_en;cap.innerHTML=`<strong>${ar?it.title_ar:it.title_en}</strong><span>${ar?it.desc_ar:it.desc_en}</span>`;lb.classList.add('open');body.classList.add('lightbox-active')}
+function closeLb(){lb.classList.remove('open');body.classList.remove('lightbox-active')}
+document.querySelectorAll('.image-button').forEach((b,i)=>b.onclick=()=>openLb(i));document.querySelector('.lightbox-close').onclick=closeLb;document.querySelector('.lightbox-prev').onclick=()=>openLb(active-1);document.querySelector('.lightbox-next').onclick=()=>openLb(active+1);lb.onclick=e=>{if(e.target===lb)closeLb()};
+document.querySelector('.contact-form').onsubmit=e=>{e.preventDefault();let ar=document.documentElement.lang==='ar',v=[...e.currentTarget.querySelectorAll('input,textarea')].map(x=>x.value.trim()),lines=[ar?'استفسار من موقع Scalixr Experience':'Scalixr Experience Inquiry','',v[0]?(ar?'الاسم: ':'Name: ')+v[0]:'',v[1]?(ar?'البريد الإلكتروني: ':'Email: ')+v[1]:'',v[2]?(ar?'الهاتف: ':'Phone: ')+v[2]:'',v[3]?(ar?'الرسالة: ':'Message: ')+v[3]:''].filter(Boolean);window.open('https://wa.me/966503449892?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener,noreferrer')};
+</script></body></html>
